@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Healthy Bites - Community Feed</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0df26c",
+                        "background-light": "#f5f8f7",
+                        "background-dark": "#102217",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen pb-24">
+<!-- Top Navigation Header -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+<div class="flex items-center justify-between px-4 py-3 max-w-2xl mx-auto">
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="text-lg font-bold tracking-tight">Healthy Bites Feed</h1>
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-primary/10 transition-colors relative">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-primary rounded-full"></span>
+</button>
+</div>
+</header>
+<main class="max-w-2xl mx-auto">
+<!-- Highlights/Stories Section -->
+<div class="flex w-full overflow-x-auto no-scrollbar px-4 py-6 gap-6 items-start">
+<div class="flex flex-col items-center gap-2 min-w-[72px]">
+<div class="w-16 h-16 rounded-full p-0.5 border-2 border-primary">
+<div class="w-full h-full bg-center bg-cover rounded-full" data-alt="Award winning healthy salad dish close up" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDrEl0XgfnHuKwByEkZgHYN0AavfYNvQIcduZMTxDY4Shm48b4NKaKdYtDbnxgStAaDEeVAHq-0ONnpfPTMG6X7Gu5MLzJYLXh7-Mo3wTCKfYOLaEJf6kU798aXB50nNl9QF5_IadWyxFgOaoFGvecZxcaFH-znE8j0JAiZC16sDQPQ3k5LgykA70NvWQ69W6rkyT0olq7OkfZH52eJiCWwL5JZrRz6UeRIL_YrCu-5gPIXcHbKhq4qOlUQXpeUPTfjkrk_tKzu37E");'></div>
+</div>
+<p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Chef's Pick</p>
+</div>
+<div class="flex flex-col items-center gap-2 min-w-[72px]">
+<div class="w-16 h-16 rounded-full p-0.5 border-2 border-primary/30">
+<div class="w-full h-full bg-center bg-cover rounded-full" data-alt="Trending healthy keto meal prep bowls" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA9Nlk1zB45-o0r8RmQSZEO5G2pGRHMD506qOjtZXa3t_Tr979H7K79H8fLjZk58LNNMx7myLMRf9CKUzZz6uIzBgnNztNbkxJkNhQlqgZIRQqCcdfjkaJGbnYlH7XZX_WcF9HNMBUM6lopaPdGi2uiyYRnMi_GF8YGWgivOSJ0F7PRgZbdfDgAE9HpAIsHeFLlHT1taEmcrDUSRWAxzApTPN1kZykBtgUsmWoyPcgDmyPEQEe8ghKR5ra-Kq-8F39DI1_GyFJIbw4");'></div>
+</div>
+<p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Trending</p>
+</div>
+<div class="flex flex-col items-center gap-2 min-w-[72px]">
+<div class="w-16 h-16 rounded-full p-0.5 border-2 border-primary/30">
+<div class="w-full h-full bg-center bg-cover rounded-full" data-alt="New vibrant vegan buddha bowl" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAnaQfK4G-618-tASeUyVy1VQTf_5H9hf02SMxLqY2PWBgk07JzBjznUzNEsx3PED_RSk3aYE_a_EPOVYWaeXZVTmhtin-HHHbV3ebQaj_wTgaLny5g-HZbN5HK0tQZ4EIQbDZg3CXG2ALKd9Jke2kk1-Q5_ACKAIu2LM18yr73_9q-K9EneAe3lspl5uggZuUhehypDMVCVxF94RR6iEe3eOFxUFspCzOPEft7wkCkLHXSkvwlvQ_TvxXMSX0v-WnEiWjPryl4ezQ");'></div>
+</div>
+<p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">New</p>
+</div>
+<div class="flex flex-col items-center gap-2 min-w-[72px]">
+<div class="w-16 h-16 rounded-full p-0.5 border-2 border-primary/30">
+<div class="w-full h-full bg-center bg-cover rounded-full" data-alt="Healthy smoothie bowl with berries" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDbRXOkYi4BuEAhmi5gu_-YkmnYzIcBwj3J_dGOfjRRvL96-IsOCvhYiO6GDMNcJMM_fB4I-eu135bm82oqknMl6cxpzmJBeV3wha68cr3wcXkhAMVqS2ecKHmEIAsy-RCMqMDQ0OzWiVDwiwrOE1EZFO-NLbK8UU7DO1RjZRygfKBU-6ZKKeXxYnDtWUjvlebQ9bTwPfH--Gwk52kED3xpsZ4MmzAYQ2FGuL6r9F40fkY1OccW5e8cc2x65kyZmegv9mJdOk4JHBA");'></div>
+</div>
+<p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Keto</p>
+</div>
+<div class="flex flex-col items-center gap-2 min-w-[72px]">
+<div class="w-16 h-16 rounded-full p-0.5 border-2 border-primary/30">
+<div class="w-full h-full bg-center bg-cover rounded-full" data-alt="Balanced plate with fish and greens" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBzOv0NWXlVru2HWg24D-YdujJIk46ycOXsbEh2CZ1804jauLzCCqjXAeSKtvqUxRSlb1IQF4e7zGavwyfjnll09cqB75OBQv319HLmiBAVP_ZOrCIuWtBTFF7HDnBfFkveqeUl8iD36_CWghH1Oq-REuLNILctmqmp3SPw_SbQI_2NQwUTZxLP9-XNEK3mB9B-1vdzuU2or7HjRHgu-w0Sq1A1TL7LIWadpyDlSXrIQdThChpajK-J7x9GV3mGD5QrhcgD2B-x0Fw");'></div>
+</div>
+<p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Healthy</p>
+</div>
+</div>
+<!-- Section Title -->
+<div class="px-4 pb-4">
+<h2 class="text-2xl font-bold tracking-tight">Community Inspiration</h2>
+<p class="text-slate-500 text-sm">Real meals from real people.</p>
+</div>
+<!-- Feed Posts -->
+<div class="space-y-8 px-4">
+<!-- Post 1 -->
+<article class="bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="flex items-center justify-between p-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-center bg-cover" data-alt="Portrait of Sarah Miller" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCb21EJAVZRDyxXDwgd6xCV9281pAMseemFMdrYhVl0KgqFPDyMyZui7weH1G4qR0qT44W_lb2Z8WNfZVQMvw1OioIYAgb0ZRqDhNChyFMOYSX_z9i29IzjVc7QxgDhOR5RDp7qm3hUT5jv7ORh4SEQvCPgVf3OU6i0R_IXy5hNBR_P6OBbZwlJhDUL0sRyoMslvl3P_YIxq2mVBDoIZtJgbGbA0JXxItn5PHYIAyld_MWsf8daDnl3UTiEeXLvs8qrC-LcoJQ1cEk");'></div>
+<div>
+<p class="font-bold text-sm">Sarah Miller</p>
+<p class="text-xs text-slate-500">2h ago • San Francisco</p>
+</div>
+</div>
+<button class="material-symbols-outlined text-slate-400">more_horiz</button>
+</div>
+<div class="relative w-full aspect-[4/5] bg-slate-200">
+<div class="w-full h-full bg-center bg-cover" data-alt="Vibrant mediterranean salad bowl with hummus" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDl04tEN5s1bPTkMbQOeghjSjws9YBYzAnwK3Lvxs-rlQ_yXgmKQbysbsHUJuBfJW7ZbzA0V4n_Bc73aq3pyp5xPgAz8axB0OeBnMZCp7pgfArBQvzbgDrtl0HZ4pbUbXR1bExwRj3ONZZr3g7bEmf_WQ5Zs2csCoMexDwe4mehKTN7cLrKx-_EflxY0O5PZQBievrtK5YCLPaNAKtbn4JZEYOUOEFPqMA84kWPMN405LKF-C6atW6mfP-XRvSY0wxY0ilNpm-YfSU");'></div>
+</div>
+<div class="p-4 space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<button class="flex items-center gap-1.5 text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined text-red-500 fill-1">favorite</span>
+<span class="text-sm font-semibold">1.2k</span>
+</button>
+<button class="flex items-center gap-1.5 text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-sm font-semibold">84</span>
+</button>
+<button class="material-symbols-outlined text-slate-700 dark:text-slate-300">share</button>
+</div>
+<button class="bg-primary text-slate-900 px-4 py-1.5 rounded-lg text-sm font-bold shadow-sm hover:opacity-90 transition-opacity">
+                            View Recipe
+                        </button>
+</div>
+<div>
+<p class="text-sm leading-relaxed">
+<span class="font-bold">Sarah Miller</span> Sunday brunch was a vibe! Super fresh Mediterranean bowl with extra hummus. Kept it keto-friendly! 🥗✨ #healthyeating #mealprep
+                        </p>
+</div>
+</div>
+</article>
+<!-- Post 2 -->
+<article class="bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="flex items-center justify-between p-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-center bg-cover" data-alt="Portrait of Marcus Chen" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDvJwwQFFP6_br5CtPVS7PT9Vp0d25H2UVsjKPOfqUFoiDm0itCP0WbD8yjXrO-5mOdCLtj4pGVn75IIVv2wz5hf0zhoLXRUMYw-qdgv6n99tRpYvQN_ZXcMGs9Wsvtu33gwmrmNk1ki_qk48MlkE8Cxd4vMV0a09omI5cxGHZ5gh4ge4ByhrFibK8TvAWkcwx1AQ4OLO8uNpeisHYJxLZnWuyNbfnJ06szltW5xqGGTw9IWcaiBDPdGv71AONwGSLWkQe6PjDKQ5M");'></div>
+<div>
+<p class="font-bold text-sm">Marcus Chen</p>
+<p class="text-xs text-slate-500">5h ago • Chef's Choice</p>
+</div>
+</div>
+<button class="material-symbols-outlined text-slate-400">more_horiz</button>
+</div>
+<div class="relative w-full aspect-[4/5] bg-slate-200">
+<div class="w-full h-full bg-center bg-cover" data-alt="Gourmet seared salmon with asparagus" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCNipvctehe6sxn93Ow2NXiAeF4YQYYhsg1heyjrDPgXBFor3FQeRLup3lzlz0rHiyZ8A9IR5wcy2HFT1eIYNTgQZZ3W-0zza1TseIA-ghhco0w2JbxgYNFmuFuxMswojjA8trmoYhOOxe6khd0gyPPvurOWbwY5pBzD2GhpzFTRdIJANFv0wdd4G0fxSsiqRm89-ivvlrrKqTLSpzjXRz8aUAu7I23BqbGZxOSwdCz2bFjttQPcLOmYiLTMXwiZitRuH3lbRlNeUk");'></div>
+<div class="absolute top-4 right-4 bg-primary/90 backdrop-blur-sm text-slate-900 text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-tighter shadow-sm">
+                        Chef's Choice
+                    </div>
+</div>
+<div class="p-4 space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<button class="flex items-center gap-1.5 text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined">favorite</span>
+<span class="text-sm font-semibold">456</span>
+</button>
+<button class="flex items-center gap-1.5 text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-sm font-semibold">22</span>
+</button>
+<button class="material-symbols-outlined text-slate-700 dark:text-slate-300">share</button>
+</div>
+<button class="bg-primary text-slate-900 px-4 py-1.5 rounded-lg text-sm font-bold shadow-sm hover:opacity-90 transition-opacity">
+                            View Recipe
+                        </button>
+</div>
+<div>
+<p class="text-sm leading-relaxed">
+<span class="font-bold">Marcus Chen</span> Perfectly seared wild salmon with charred asparagus. High protein, low carb, maximum flavor. 🍋🐟
+                        </p>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed bottom-24 right-6 bg-primary text-slate-900 p-4 rounded-full shadow-2xl flex items-center gap-2 hover:scale-105 active:scale-95 transition-all z-40">
+<span class="material-symbols-outlined">add_a_photo</span>
+<span class="font-bold pr-1">Post Meal</span>
+</button>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 z-50">
+<div class="max-w-2xl mx-auto flex items-center justify-around py-3 px-4">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-1">home</span>
+<span class="text-[10px] font-medium uppercase tracking-tighter">Feed</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="text-[10px] font-medium uppercase tracking-tighter">Planner</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="text-[10px] font-medium uppercase tracking-tighter">Search</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium uppercase tracking-tighter">Profile</span>
+</a>
+</div>
+</nav>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .fill-1 {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</body></html>

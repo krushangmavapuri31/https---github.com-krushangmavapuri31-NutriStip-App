@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* ============================================================
+   NutriSnap Design System — extracted from Stitch UI screens
+   ============================================================ */
+
+@theme {
+  --color-primary: #0df26c;
+  --color-background-light: #f5f8f7;
+  --color-background-dark: #102217;
+  --color-charcoal: #1a2e23;
+  --color-emerald-dark: #065f46;
+  --font-family-display: "Inter", sans-serif;
+}
+
+/* Glassmorphism card used across Dashboard & Premium screens */
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(13, 242, 108, 0.1);
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  min-height: 100dvh;
+  -webkit-font-smoothing: antialiased;
+}

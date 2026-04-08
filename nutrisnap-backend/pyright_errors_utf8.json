@@ -1,0 +1,222 @@
+﻿{
+    "version": "1.1.408",
+    "time": "1774728135003",
+    "generalDiagnostics": [
+        {
+            "file": "f:\\Nutristip App\\nutrisnap-backend\\app\\api\\dependencies\\auth.py",
+            "severity": "error",
+            "message": "Invalid conditional operand of type \"Column[bool]\"\n┬á┬áMethod __bool__ for type \"Column[bool]\" returns type \"NoReturn\" rather than \"bool\"",
+            "range": {
+                "start": {
+                    "line": 69,
+                    "character": 11
+                },
+                "end": {
+                    "line": 69,
+                    "character": 25
+                }
+            },
+            "rule": "reportGeneralTypeIssues"
+        },
+        {
+            "file": "f:\\Nutristip App\\nutrisnap-backend\\app\\api\\dependencies\\auth.py",
+            "severity": "error",
+            "message": "Invalid conditional operand of type \"Column[bool]\"\n┬á┬áMethod __bool__ for type \"Column[bool]\" returns type \"NoReturn\" rather than \"bool\"",
+            "range": {
+                "start": {
+                    "line": 82,
+                    "character": 11
+                },
+                "end": {
+                    "line": 82,
+                    "character": 35
+                }
+            },
+            "rule": "reportGeneralTypeIssues"
+        },
+        {
+            "file": "f:\\Nutristip App\\nutrisnap-backend\\app\\api\\dependencies\\auth.py",
+            "severity": "error",
+            "message": "Invalid conditional operand of type \"ColumnElement[bool]\"\n┬á┬áMethod __bool__ for type \"ColumnElement[bool]\" returns type \"NoReturn\" rather than \"bool\"",
+            "range": {
+                "start": {
+                    "line": 96,
+                    "character": 7
+                },
+                "end": {
+                    "line": 96,
+                    "character": 42
+                }
+            },
+            "rule": "reportGeneralTypeIssues"
+        },
+        {
+            "file": "f:\\Nutristip App\\nutrisnap-backend\\app\\db\\redis.py",
+            "severity": "error",
+            "message": "Operator \">\" not supported for types \"ResponseT\" and \"Literal[0]\"\n┬á┬áOperator \">\" not supported for types \"Awaitable[Any]\" and \"Literal[0]\" when expected type is \"bool\"",
+            "range": {
+                "start": {
+                    "line": 61,
+                    "character": 15
+                },
+                "end": {
+                    "line": 61,
+                    "character": 65
+                }
+            },
+            "rule": "reportOperatorIssue"
+        },
+        {
+            "file": "f:\\Nutristip App\\nutrisnap-backend\\app\\db\\redis.py",
+            "severity": "error",
+            "message": "Type \"Awaitable[Set[Unknown]] | Set[Unknown]\" is not assignable to return type \"set[Unknown]\"\n┬á┬áType \"Awaitable[Set[Unknown]] | Set[Unknown]\" is not assignable to type \"set[Unknown]\"\n┬á┬á┬á┬á\"Awaitable[Set[Unknown]]\" is not assignable to \"set[Unknown]\"",
+            "range": {
+                "start": {
+                    "line": 99,
+                    "character": 15
+                },
+                "end": {
+                    "line": 99,
+                    "character": 19
+                }
+            },
+            "rule": "reportReturnType"
+        },
+        {
+            "file": "f:\\Nutristip App\\nutrisnap-backend\\app\\db\\redis.py",
+            "severity": "error",
+            "message": "Type \"Awaitable[int] | int\" is not assignable to return type \"int\"\n┬á┬áType \"Awaitable[int] | int\" is not assignable to type \"int\"\n┬á┬á┬á┬á\"Awaitable[int]\" is not assignable to \"int\"",
+            "range": {
+                "start": {
+                    "line": 105,
+                    "character": 15
+                },
+                "end": {
+                    "line": 105,
+                    "character": 73
+                }
+            },
+            "rule": "reportReturnType"
+        },
+        {
+            "file": "f:\\Nutristip App\\nutrisnap-backend\\app\\services\\auth_service.py",
+            "severity": "error",
+            "message": "Argument of type \"Column[str]\" cannot be assigned to parameter \"hashed_password\" of type \"str\" in function \"verify_password\"\n┬á┬á\"Column[str]\" is not assignable to \"str\"",
+            "range": {
+                "start": {
+                    "line": 138,
+                    "character": 49
+                },
+                "end": {
+                    "line": 138,
+                    "character": 69
+                }
+            },
+            "rule": "reportArgumentType"
+        },
+        {
+            "file": "f:\\Nutristip App\\nutrisnap-backend\\app\\services\\auth_service.py",
+            "severity": "error",
+            "message": "Invalid conditional operand of type \"Column[bool]\"\n┬á┬áMethod __bool__ for type \"Column[bool]\" returns type \"NoReturn\" rather than \"bool\"",
+            "range": {
+                "start": {
+                    "line": 141,
+                    "character": 11
+                },
+                "end": {
+                    "line": 141,
+                    "character": 25
+                }
+            },
+            "rule": "reportGeneralTypeIssues"
+        },
+        {
+            "file": "f:\\Nutristip App\\nutrisnap-backend\\app\\services\\auth_service.py",
+            "severity": "error",
+            "message": "Invalid conditional operand of type \"Column[bool]\"\n┬á┬áMethod __bool__ for type \"Column[bool]\" returns type \"NoReturn\" rather than \"bool\"",
+            "range": {
+                "start": {
+                    "line": 206,
+                    "character": 23
+                },
+                "end": {
+                    "line": 206,
+                    "character": 37
+                }
+            },
+            "rule": "reportGeneralTypeIssues"
+        },
+        {
+            "file": "f:\\Nutristip App\\nutrisnap-backend\\app\\services\\auth_service.py",
+            "severity": "error",
+            "message": "Argument of type \"Column[int]\" cannot be assigned to parameter \"user_id\" of type \"int\" in function \"remove\"\n┬á┬á\"Column[int]\" is not assignable to \"int\"",
+            "range": {
+                "start": {
+                    "line": 213,
+                    "character": 35
+                },
+                "end": {
+                    "line": 213,
+                    "character": 42
+                }
+            },
+            "rule": "reportArgumentType"
+        },
+        {
+            "file": "f:\\Nutristip App\\nutrisnap-backend\\app\\services\\auth_service.py",
+            "severity": "error",
+            "message": "Argument of type \"Column[int]\" cannot be assigned to parameter \"subject\" of type \"str | int\" in function \"create_access_token\"\n┬á┬áType \"Column[int]\" is not assignable to type \"str | int\"\n┬á┬á┬á┬á\"Column[int]\" is not assignable to \"str\"\n┬á┬á┬á┬á\"Column[int]\" is not assignable to \"int\"",
+            "range": {
+                "start": {
+                    "line": 289,
+                    "character": 16
+                },
+                "end": {
+                    "line": 289,
+                    "character": 23
+                }
+            },
+            "rule": "reportArgumentType"
+        },
+        {
+            "file": "f:\\Nutristip App\\nutrisnap-backend\\app\\services\\auth_service.py",
+            "severity": "error",
+            "message": "Argument of type \"Column[int]\" cannot be assigned to parameter \"subject\" of type \"str | int\" in function \"create_refresh_token\"\n┬á┬áType \"Column[int]\" is not assignable to type \"str | int\"\n┬á┬á┬á┬á\"Column[int]\" is not assignable to \"str\"\n┬á┬á┬á┬á\"Column[int]\" is not assignable to \"int\"",
+            "range": {
+                "start": {
+                    "line": 293,
+                    "character": 54
+                },
+                "end": {
+                    "line": 293,
+                    "character": 61
+                }
+            },
+            "rule": "reportArgumentType"
+        },
+        {
+            "file": "f:\\Nutristip App\\nutrisnap-backend\\app\\services\\auth_service.py",
+            "severity": "error",
+            "message": "Argument of type \"Column[int]\" cannot be assigned to parameter \"user_id\" of type \"int\" in function \"add\"\n┬á┬á\"Column[int]\" is not assignable to \"int\"",
+            "range": {
+                "start": {
+                    "line": 297,
+                    "character": 32
+                },
+                "end": {
+                    "line": 297,
+                    "character": 39
+                }
+            },
+            "rule": "reportArgumentType"
+        }
+    ],
+    "summary": {
+        "filesAnalyzed": 25,
+        "errorCount": 13,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 5.729
+    }
+}
+

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0df26c",
+                        "background-light": "#f5f8f7",
+                        "background-dark": "#102217",
+                        "charcoal": "#1a2e23",
+                        "emerald-dark": "#065f46"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Premium Diet Planner - Login</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<div class="relative flex h-full min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden">
+<div class="flex items-center p-4 justify-between">
+<div class="text-charcoal dark:text-slate-100 flex size-12 shrink-0 items-center cursor-pointer" data-icon="ArrowLeft">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-charcoal dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-12">Premium Diet Planner</h2>
+</div>
+<div class="flex flex-col items-center px-6 pt-8 pb-4">
+<div class="w-20 h-20 bg-primary/20 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-emerald-dark dark:text-primary text-5xl">nutrition</span>
+</div>
+<h1 class="text-charcoal dark:text-slate-100 tracking-tight text-3xl font-bold leading-tight text-center">Welcome Back</h1>
+<p class="text-slate-600 dark:text-slate-400 mt-2 text-center">Continue your journey to a healthier you.</p>
+</div>
+<div class="max-w-[480px] w-full mx-auto px-6 space-y-4">
+<!-- Email Input -->
+<div class="flex flex-col w-full">
+<p class="text-charcoal dark:text-slate-200 text-sm font-semibold leading-normal pb-2">Email Address</p>
+<input class="form-input flex w-full rounded-xl text-charcoal dark:text-slate-100 focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-emerald-dark/10 dark:border-slate-700 bg-white dark:bg-charcoal/50 h-14 placeholder:text-slate-400 p-[15px] text-base font-normal transition-all" placeholder="name@example.com" type="email" value=""/>
+</div>
+<!-- Password Input -->
+<div class="flex flex-col w-full">
+<div class="flex justify-between items-end pb-2">
+<p class="text-charcoal dark:text-slate-200 text-sm font-semibold leading-normal">Password</p>
+<a class="text-emerald-dark dark:text-primary text-xs font-semibold hover:underline" href="#">Forgot Password?</a>
+</div>
+<div class="flex w-full items-stretch rounded-xl overflow-hidden border border-emerald-dark/10 dark:border-slate-700 bg-white dark:bg-charcoal/50 focus-within:ring-2 focus-within:ring-primary/50 transition-all">
+<input class="form-input flex w-full rounded-xl text-charcoal dark:text-slate-100 focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-emerald-dark/10 dark:border-slate-700 bg-white dark:bg-charcoal/50 h-14 placeholder:text-slate-400 p-[15px] text-base font-normal transition-all" placeholder="••••••••" type="password" value=""/>
+<div class="text-slate-400 flex items-center justify-center px-4 cursor-pointer" data-icon="Eye">
+<span class="material-symbols-outlined">visibility</span>
+</div>
+</div>
+</div>
+<!-- Login Button -->
+<button class="w-full bg-primary hover:bg-[#0be664] text-charcoal font-bold py-4 rounded-xl shadow-[0_8px_30px_rgb(13,242,108,0.3)] transition-all duration-300 active:scale-[0.98] mt-4">
+                Login to My Plan
+            </button>
+<!-- Divider -->
+<div class="relative flex py-5 items-center">
+<div class="flex-grow border-t border-emerald-dark/10 dark:border-slate-700"></div>
+<span class="flex-shrink mx-4 text-slate-400 text-sm font-medium">OR</span>
+<div class="flex-grow border-t border-emerald-dark/10 dark:border-slate-700"></div>
+</div>
+<!-- Social Logins Grid -->
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-3 border border-emerald-dark/10 dark:border-slate-700 bg-white dark:bg-charcoal py-3 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors shadow-sm hover:shadow-md active:bg-slate-100 dark:active:bg-slate-700">
+<img alt="" class="w-5 h-5" data-alt="Google colorful logo icon" logo\".svg"="" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUlbnAYr8G2xMGeziiOEXwYLAt8KNv0gCm0n2gOwWTug5vMZ3KCe9z9RmdL1hIHZWJon4SL5V9YOGnpmE1Iy7nZ0zsi0XSh3CiRA_f5huXIo4JqL82y2G5M-z_13wHpodiohsNjJ8640ib0U3WLtkJUNb8mZS0G2TCD2cflcsDiNyf1iLqVXY3U7OkF_hrQwA6rFFwdoEPS7LyPnffuBaN5cftTW5g8ARVO4rKjOqi4OYMEtx9kBttjz7FIixwg-Cf6XPJPwRngms"/>
+<span class="text-sm font-semibold">Google</span>
+</button>
+<button class="flex items-center justify-center gap-3 border border-emerald-dark/10 dark:border-slate-700 bg-white dark:bg-charcoal py-3 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors shadow-sm hover:shadow-md active:bg-slate-100 dark:active:bg-slate-700">
+<img alt="" class="w-5 h-5 dark:invert" data-alt="Apple minimalist logo icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBF4YEmk5OkCMcc_opIcl4MVa66XlsQNmMUhZg7g8679jEFf6aWWnv8MRqBPzlXRefT-5YiM4COH34s3u524slGzQgivHt3CqOA-xje476JU0wK-8ccCNMG8grs1TbBZVuf63XP8msYsFRiDiZPjw1ViK2Kcy2cI4AZeSdqE8QcxIpE82bHByGF2IIQDF3xoqW3pXZwCRQcB5qO8BkkV1B0FjYRKRdOYHc4yOcuh593Xk0vcxCsokM0rvoi4G1NoDPnNncc9Bx-MlY"/>
+<span class="text-sm font-semibold">Apple</span>
+</button>
+<button class="flex items-center justify-center gap-3 border border-emerald-dark/10 dark:border-slate-700 bg-white dark:bg-charcoal py-3 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors shadow-sm hover:shadow-md active:bg-slate-100 dark:active:bg-slate-700">
+<img alt="" class="w-5 h-5" data-alt="Facebook brand logo icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF4UYIi5DTDlii5-OlOlzNnkUiLphWRMzQykSUrlQVaLeJUg9Yc1YfrflrLvjSNvP3V5YpD6mIBX37M78QV_2fusPeQzqgXHxgeJYyEwL4a6_qyW8PohNTcAgXVzN1lzF8qjmV_jdEOlpXFScsc_mlzPcIDI03DBr-_i5u8hHQnyi22_S0c2Z-qxgfs7T8o_BIE_5z_Gb1q6bstaplSuQQfcBZKUe2LJncA63PAt0dKNw_Uz_hBikHWNoMTj3cXc6tsEwzT6SZsB0"/>
+<span class="text-sm font-semibold">Facebook</span>
+</button>
+<button class="flex items-center justify-center gap-3 border border-emerald-dark/10 dark:border-slate-700 bg-white dark:bg-charcoal py-3 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors shadow-sm hover:shadow-md active:bg-slate-100 dark:active:bg-slate-700">
+<img alt="" class="w-5 h-5" data-alt="LinkedIn professional logo icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXENQL5jqyaaUE_MJgN5ywRbSmJ2AgfQlHoZPPbdEAQTTBv92nEM_uHfwPaQwuoOWGYgWu3yl_QK-rotG2VzsnSv5lo9ChNIk2AG4GFjIDlwnadjxAq1or1bjw22RYeD2dWBqTAg5znHV3Jelm8JmE09nfakr42qrzXrBFGV1hrvazfkhLaWSMOuPYPZOavv4n04yJkO5r_meBa4fBISbf8Ov0IyPD-jZ3xRjz6xbr1P8I2jEvPld4KmDP8TCWZWCJuYGKSm-4Sho"/>
+<span class="text-sm font-semibold">LinkedIn</span>
+</button>
+</div>
+</div>
+<div class="mt-auto pb-10 px-6 text-center">
+<p class="text-slate-600 dark:text-slate-400 text-sm">
+                Don't have an account? 
+                <a class="text-emerald-dark dark:text-primary font-bold hover:underline" href="#">Sign Up</a>
+</p>
+</div>
+</div>
+</body></html>

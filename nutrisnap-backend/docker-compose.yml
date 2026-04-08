@@ -1,0 +1,161 @@
+# =============================================================================
+#  NutriSnap Backend — Docker Compose
+#  Complete local development stack:
+#    backend  → FastAPI (port 8000)
+#    postgres → PostgreSQL 16 (port 5432)
+#    redis    → Redis 7 (port 6379)
+#    elasticsearch → ES 8.x (port 9200)
+# =============================================================================
+
+services:
+
+  # ── PostgreSQL Database ──────────────────────────────────────────────────
+  postgres:
+    image: postgres:16-alpine
+    container_name: nutrisnap-postgres
+    restart: unless-stopped
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./scripts/init-db.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    environment:
+      POSTGRES_USER: nutrisnap_user
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-nutrisnap_secret_2026}
+      POSTGRES_DB: nutrisnap_db
+      PGDATA: /var/lib/postgresql/data/pgdata
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nutrisnap_user -d nutrisnap_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    networks:
+      - nutrisnap-network
+
+
+  # ── Redis Cache & Message Broker ─────────────────────────────────────────
+  redis:
+    image: redis:7-alpine
+    container_name: nutrisnap-redis
+    restart: unless-stopped
+    command: >
+      redis-server
+        --maxmemory 256mb
+        --maxmemory-policy allkeys-lru
+        --appendonly yes
+        --save 60 1000
+    volumes:
+      - redis_data:/data
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - nutrisnap-network
+
+
+  # ── Elasticsearch (Food Search Engine) ───────────────────────────────────
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.14.3
+    container_name: nutrisnap-elasticsearch
+    restart: unless-stopped
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+      - xpack.security.http.ssl.enabled=false
+      - ES_JAVA_OPTS=-Xms512m -Xmx512m
+      - cluster.name=nutrisnap-search
+      - bootstrap.memory_lock=true
+    ulimits:
+      memlock:
+        soft: -1
+        hard: -1
+      nofile:
+        soft: 65536
+        hard: 65536
+    volumes:
+      - es_data:/usr/share/elasticsearch/data
+    ports:
+      - "9200:9200"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:9200/_cluster/health?wait_for_status=yellow&timeout=5s || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    networks:
+      - nutrisnap-network
+
+
+  # ── NutriSnap Backend (FastAPI) ──────────────────────────────────────────
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: nutrisnap-backend
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      elasticsearch:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+    environment:
+      # --- Application ---
+      APP_NAME: NutriSnap
+      APP_ENV: ${APP_ENV:-development}
+      DEBUG: ${DEBUG:-true}
+
+      # --- Database (points to the postgres service) ---
+      DATABASE_URL: postgresql://nutrisnap_user:${POSTGRES_PASSWORD:-nutrisnap_secret_2026}@postgres:5432/nutrisnap_db
+
+      # --- JWT ---
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:-ce18e03e498c4dce95e9663d919a9f244199daea810c920bf8032c7f21cbffcc}
+      JWT_ALGORITHM: HS256
+      JWT_ACCESS_TOKEN_EXPIRE_MINUTES: ${JWT_ACCESS_TOKEN_EXPIRE_MINUTES:-30}
+      JWT_REFRESH_TOKEN_EXPIRE_DAYS: ${JWT_REFRESH_TOKEN_EXPIRE_DAYS:-30}
+
+      # --- Redis (points to the redis service) ---
+      REDIS_URL: redis://redis:6379/0
+
+      # --- Elasticsearch ---
+      ELASTICSEARCH_URL: http://elasticsearch:9200
+
+      # --- Google Gemini AI ---
+      GOOGLE_GEMINI_API_KEY: ${GOOGLE_GEMINI_API_KEY:-}
+
+      # --- CORS ---
+      CORS_ORIGINS: '["http://localhost:3000","http://localhost:8080","http://127.0.0.1:3000"]'
+    volumes:
+      # Mount source code for hot-reload during development
+      - ./app:/app/app:ro
+    networks:
+      - nutrisnap-network
+
+
+# =============================================================================
+#  Persistent Volumes
+# =============================================================================
+volumes:
+  postgres_data:
+    driver: local
+  redis_data:
+    driver: local
+  es_data:
+    driver: local
+
+
+# =============================================================================
+#  Network
+# =============================================================================
+networks:
+  nutrisnap-network:
+    driver: bridge
+    name: nutrisnap-network

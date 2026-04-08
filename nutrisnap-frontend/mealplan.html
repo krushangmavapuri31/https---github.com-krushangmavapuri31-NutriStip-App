@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0df26c",
+                        "background-light": "#f5f8f7",
+                        "background-dark": "#102217",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Daily Meal Plan</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Header -->
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-4 pt-4 pb-2">
+<div class="flex items-center justify-between">
+<button class="flex items-center justify-center size-10 rounded-full bg-slate-200/50 dark:bg-slate-800/50">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold">Daily Meal Plan</h1>
+<button class="flex items-center justify-center size-10 rounded-full bg-slate-200/50 dark:bg-slate-800/50 text-primary">
+<span class="material-symbols-outlined">calendar_today</span>
+</button>
+</div>
+<!-- Horizontal Date Picker -->
+<div class="flex gap-3 py-4 overflow-x-auto no-scrollbar">
+<div class="flex flex-col items-center justify-center min-w-[56px] h-20 rounded-2xl bg-slate-200/50 dark:bg-slate-800/50">
+<p class="text-xs opacity-60">Mon</p>
+<p class="text-lg font-bold">12</p>
+</div>
+<div class="flex flex-col items-center justify-center min-w-[56px] h-20 rounded-2xl bg-primary text-background-dark">
+<p class="text-xs font-medium">Tue</p>
+<p class="text-lg font-bold">13</p>
+<div class="size-1.5 bg-background-dark rounded-full mt-1"></div>
+</div>
+<div class="flex flex-col items-center justify-center min-w-[56px] h-20 rounded-2xl bg-slate-200/50 dark:bg-slate-800/50">
+<p class="text-xs opacity-60">Wed</p>
+<p class="text-lg font-bold">14</p>
+</div>
+<div class="flex flex-col items-center justify-center min-w-[56px] h-20 rounded-2xl bg-slate-200/50 dark:bg-slate-800/50">
+<p class="text-xs opacity-60">Thu</p>
+<p class="text-lg font-bold">15</p>
+</div>
+<div class="flex flex-col items-center justify-center min-w-[56px] h-20 rounded-2xl bg-slate-200/50 dark:bg-slate-800/50">
+<p class="text-xs opacity-60">Fri</p>
+<p class="text-lg font-bold">16</p>
+</div>
+<div class="flex flex-col items-center justify-center min-w-[56px] h-20 rounded-2xl bg-slate-200/50 dark:bg-slate-800/50">
+<p class="text-xs opacity-60">Sat</p>
+<p class="text-lg font-bold">17</p>
+</div>
+</div>
+</header>
+<!-- Main Content: Vertical Timeline -->
+<main class="flex-1 px-4 pb-32">
+<div class="relative">
+<!-- Timeline Line -->
+<div class="absolute left-4 top-0 bottom-0 w-0.5 bg-slate-200 dark:bg-slate-800 -z-10"></div>
+<!-- Breakfast Card -->
+<div class="flex gap-4 mb-8">
+<div class="relative">
+<div class="size-8 rounded-full bg-primary flex items-center justify-center text-background-dark ring-4 ring-background-light dark:ring-background-dark">
+<span class="material-symbols-outlined text-sm font-bold">wb_twilight</span>
+</div>
+</div>
+<div class="flex-1">
+<p class="text-sm font-semibold text-primary mb-1">08:00 AM • Breakfast</p>
+<div class="bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="relative h-32 bg-cover bg-center" data-alt="Healthy avocado toast with poached eggs" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDEcQTfKvPzWwjBJqFuMaR2Aa33AkNmdgn2BWcRZ3IaXwZ7IGPuG8cZPaGuVt3uPVzP4Vqt3AomCuO4sA4jIA7XPcDpGmmitz4i-yTnW5HkfkEdKiUJS9Axdeb9XuBjVZ7iyeT6mqcWDK_-samCur-kfko4VRNClW6G19jrXFiXIrQGdi5jg48ynfhxx32HhJpPfr1xxWyVpMnxKqSD_WDTAWV29IfG-ttLgAzasnu0cszdS1vWjPOmHvV7hn7sax-ShfS_137JQOI')">
+<button class="absolute top-2 right-2 size-8 bg-black/40 backdrop-blur-md rounded-full text-white flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">swap_horiz</span>
+</button>
+</div>
+<div class="p-4">
+<h3 class="font-bold text-lg">Avocado Toast &amp; Egg</h3>
+<p class="text-sm opacity-70 mb-3">350 kcal • 12g Protein • 15 mins</p>
+<button class="w-full py-2 bg-primary text-background-dark font-bold rounded-lg transition-transform active:scale-95">Cook Now</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Snack 1 Card -->
+<div class="flex gap-4 mb-8">
+<div class="relative">
+<div class="size-8 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-slate-500 ring-4 ring-background-light dark:ring-background-dark">
+<span class="material-symbols-outlined text-sm font-bold">nutrition</span>
+</div>
+</div>
+<div class="flex-1">
+<p class="text-sm font-semibold opacity-60 mb-1">10:30 AM • Snack 1</p>
+<div class="bg-white dark:bg-slate-900 rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-800 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-12 rounded-lg bg-cover bg-center" data-alt="Greek yogurt with fresh berries" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDn6P2Z3c97wv_d_haz9E32QGsREDXGJgyHsbgo2zqXeLX2EH0EOXCukPVDRgA7RN714oN9BMWSNx7l3h0r7nFdVsd6wDxjqzXMGw-pYykAtuCHT_TA2IDMhV7en0UhzWaUwAjuIDuYg-ifEPpPmWSwT3L_QSKpRCVSHjMRewXF4zpmztYQvtJKZQaKgEvoXsUziP2MeAN2MueVoI1Ha4scmD0HN2PsZhc-Xx-HxN9XRrHtlwewmtr6ZPh9_3uY7SyznfZs27kdWRg')"></div>
+<div>
+<h3 class="font-bold">Greek Yogurt &amp; Berries</h3>
+<p class="text-xs opacity-70">180 kcal • 15g Protein</p>
+</div>
+</div>
+<button class="size-8 text-slate-400">
+<span class="material-symbols-outlined">swap_horiz</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Lunch Card -->
+<div class="flex gap-4 mb-8">
+<div class="relative">
+<div class="size-8 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-slate-500 ring-4 ring-background-light dark:ring-background-dark">
+<span class="material-symbols-outlined text-sm font-bold">light_mode</span>
+</div>
+</div>
+<div class="flex-1">
+<p class="text-sm font-semibold opacity-60 mb-1">01:30 PM • Lunch</p>
+<div class="bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="relative h-32 bg-cover bg-center" data-alt="Fresh Mediterranean quinoa salad" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBQW331BSIr85OM7t0dA4bxC9pQ2Zx1fZzjICjZyi_tyO58utIluYz0KC7AGjDm8UHDFj8igcCDTddSDIpJs0CvLFeLeJb7pcVU-TK2zOUDHaeA4QdESQWV89sxTW7H7cMTtuq92YubZRFEYtk-2Oz1q4mrDtzj0VcxwNvuGlEPEEbCZUFmstQYH2i4PO8rK33wLD38Fe81XYGFbPVWKHshG2po3iobtPOc3qazvHYuTQdC3H1F_Mmfhm95t7LZRfUnzvO9SoQo3FA')">
+<button class="absolute top-2 right-2 size-8 bg-black/40 backdrop-blur-md rounded-full text-white flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">swap_horiz</span>
+</button>
+</div>
+<div class="p-4">
+<h3 class="font-bold text-lg">Mediterranean Quinoa Bowl</h3>
+<p class="text-sm opacity-70 mb-3">480 kcal • 18g Protein • 20 mins</p>
+<button class="w-full py-2 bg-slate-200 dark:bg-slate-800 font-bold rounded-lg">View Recipe</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Dinner Card -->
+<div class="flex gap-4 mb-8">
+<div class="relative">
+<div class="size-8 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-slate-500 ring-4 ring-background-light dark:ring-background-dark">
+<span class="material-symbols-outlined text-sm font-bold">nights_stay</span>
+</div>
+</div>
+<div class="flex-1">
+<p class="text-sm font-semibold opacity-60 mb-1">07:00 PM • Dinner</p>
+<div class="bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="relative h-32 bg-cover bg-center" data-alt="Grilled salmon with steamed asparagus" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBSBIumIwlEuZ339tn7eD4GrSqpjUhfQFtP-CgnoZPteNxpE_qerG_yH1tfnV2F0LfRZT2KX-BziJn1wfzbMxL-I4iG9IHDil996jVJXgwIvpobwpZC5j8PnfracbvzuzFFoobBhDcY-FZrHJxeYOyXiIp0OUhyqrOadtxPeH7XNLwdt4g6yLM7dMsL3AOR-NfsUi4y6ROh7QaGPnuuSdyv8il2ZSZ5sPa2Bb9VMUVOGnboZ9gZlNZem3gktTVS73uHX1K3rsl0Q-0')">
+<button class="absolute top-2 right-2 size-8 bg-black/40 backdrop-blur-md rounded-full text-white flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">swap_horiz</span>
+</button>
+</div>
+<div class="p-4">
+<h3 class="font-bold text-lg">Grilled Salmon &amp; Asparagus</h3>
+<p class="text-sm opacity-70 mb-3">520 kcal • 34g Protein • 25 mins</p>
+<button class="w-full py-2 bg-slate-200 dark:bg-slate-800 font-bold rounded-lg">View Recipe</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Nutritional Summary & Navigation -->
+<div class="fixed bottom-0 left-0 right-0 z-20">
+<!-- Nutritional Summary Overlay -->
+<div class="bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 p-4 rounded-t-3xl shadow-[0_-8px_30px_rgb(0,0,0,0.05)]">
+<div class="flex justify-between items-center mb-4">
+<h4 class="font-bold text-sm uppercase tracking-wider opacity-60">Daily Progress</h4>
+<p class="text-sm font-bold">1,530 / 1,800 kcal</p>
+</div>
+<div class="flex gap-4">
+<div class="flex-1">
+<div class="flex justify-between text-xs mb-1">
+<span>Protein</span>
+<span class="font-bold">79g/120g</span>
+</div>
+<div class="h-1.5 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[65%]"></div>
+</div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between text-xs mb-1">
+<span>Carbs</span>
+<span class="font-bold">142g/200g</span>
+</div>
+<div class="h-1.5 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-blue-400 w-[71%]"></div>
+</div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between text-xs mb-1">
+<span>Fats</span>
+<span class="font-bold">45g/60g</span>
+</div>
+<div class="h-1.5 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-amber-400 w-[75%]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Navigation Bar -->
+<nav class="bg-background-light dark:bg-background-dark border-t border-slate-100 dark:border-slate-800 px-6 py-2 flex justify-between items-center">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="text-[10px] font-bold">Plan</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="text-[10px] font-medium">Recipes</span>
+</a>
+<div class="relative -top-6">
+<button class="size-14 bg-primary text-background-dark rounded-full flex items-center justify-center shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</div>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="text-[10px] font-medium">Grocery</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</a>
+</nav>
+</div>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</body></html>

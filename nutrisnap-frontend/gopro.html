@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0df26c",
+                        "background-light": "#f5f8f7",
+                        "background-dark": "#102217",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display transition-colors duration-300">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top Navigation -->
+<nav class="flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md sticky top-0 z-50 p-4 justify-between border-b border-primary/10">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-primary/10 cursor-pointer">
+<span class="material-symbols-outlined">close</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center">Upgrade to Pro</h2>
+<div class="flex w-10 items-center justify-end">
+<p class="text-primary text-sm font-bold leading-normal tracking-wide cursor-pointer uppercase">Restore</p>
+</div>
+</nav>
+<!-- Hero Section -->
+<div class="@container px-4 py-6">
+<div class="relative min-h-[440px] flex flex-col gap-6 overflow-hidden rounded-xl items-center justify-center p-8 text-center" data-alt="High performance athlete training in modern gym" style='background-image: linear-gradient(rgba(16, 34, 23, 0.7) 0%, rgba(16, 34, 23, 0.9) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAT8FDtA87jJy6Sc48osVC9mKvOBafJPbOKS9vZt-R3M2qgBhTda7xCU45-XVrEhtlcTxTH-z_EpkZVS-3bZQJvZDNhkc2pm0uwQA8D1yyuxZynJWhU0p_8q2UZfhJAvsYcDgX9a_syOO9nJetwuQvyq9nuXFSzJS7zKJ_Fh7JG1mMwenEexAvH9NXGCKjoAUDLFgR0dK5iHGHngSodrV2jVadP2I2jXeb2iL0rzSIZXx32A3l20wLs_vYHWwP4WzF7GDJVLhQ3-yc"); background-size: cover; background-position: center;'>
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/20 border border-primary/30 text-primary text-xs font-bold uppercase tracking-widest mb-2">
+<span class="material-symbols-outlined text-sm">workspace_premium</span>
+                    Premium Experience
+                </div>
+<div class="flex flex-col gap-4 max-w-2xl">
+<h1 class="text-white text-4xl font-black leading-tight tracking-tighter @[480px]:text-6xl">
+                        Unlock Your <span class="text-primary">Peak Potential</span>
+</h1>
+<p class="text-slate-300 text-base font-normal leading-relaxed @[480px]:text-lg">
+                        Experience the ultimate in personalized health and fitness. Our AI-driven engine adapts to your biology for 3x faster results.
+                    </p>
+</div>
+<div class="flex flex-col w-full max-w-sm gap-3 mt-4">
+<button class="flex w-full cursor-pointer items-center justify-center rounded-xl h-14 bg-primary text-background-dark text-lg font-black transition-transform hover:scale-[1.02] active:scale-[0.98] shadow-[0_0_20px_rgba(13,242,108,0.3)]">
+                        Start 7-Day Free Trial
+                    </button>
+<p class="text-slate-400 text-xs font-medium uppercase tracking-widest">No commitment. Cancel anytime.</p>
+</div>
+</div>
+</div>
+<!-- Billing Toggle -->
+<div class="flex flex-col items-center px-4 py-8">
+<div class="flex h-12 w-full max-w-md items-center justify-center rounded-xl bg-slate-200 dark:bg-slate-800 p-1.5">
+<label class="flex cursor-pointer h-full grow items-center justify-center rounded-lg px-4 transition-all has-[:checked]:bg-white dark:has-[:checked]:bg-slate-700 has-[:checked]:shadow-sm text-slate-500 has-[:checked]:text-primary font-bold text-sm">
+<span class="truncate">Monthly</span>
+<input checked="" class="hidden" name="billing_cycle" type="radio" value="monthly"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center rounded-lg px-4 transition-all has-[:checked]:bg-white dark:has-[:checked]:bg-slate-700 has-[:checked]:shadow-sm text-slate-500 has-[:checked]:text-primary font-bold text-sm">
+<span class="truncate">Yearly (Save 20%)</span>
+<input class="hidden" name="billing_cycle" type="radio" value="yearly"/>
+</label>
+</div>
+</div>
+<!-- Comparison Table -->
+<section class="px-4 py-8 max-w-4xl mx-auto w-full">
+<h2 class="text-slate-900 dark:text-slate-100 text-2xl font-black leading-tight tracking-tight mb-8 text-center uppercase italic">Compare Your Edge</h2>
+<div class="grid grid-cols-3 gap-0 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-white dark:bg-slate-900/50 shadow-xl">
+<!-- Header -->
+<div class="p-4 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/50"></div>
+<div class="p-4 border-b border-slate-200 dark:border-slate-800 text-center font-bold text-slate-400 uppercase text-xs tracking-widest flex items-center justify-center bg-slate-50 dark:bg-slate-800/50">Free</div>
+<div class="p-4 border-b border-slate-200 dark:border-slate-800 text-center font-black text-primary uppercase text-sm tracking-widest flex items-center justify-center bg-primary/5">Pro</div>
+<!-- Row 1: AI Coaching -->
+<div class="p-5 border-b border-slate-100 dark:border-slate-800 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl">psychology</span>
+<span class="font-semibold text-sm">AI Coaching</span>
+</div>
+<div class="p-5 border-b border-slate-100 dark:border-slate-800 flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-300">remove</span>
+</div>
+<div class="p-5 border-b border-slate-100 dark:border-slate-800 flex items-center justify-center bg-primary/5">
+<span class="material-symbols-outlined text-primary font-black">check_circle</span>
+</div>
+<!-- Row 2: DNA Plans -->
+<div class="p-5 border-b border-slate-100 dark:border-slate-800 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl">genetics</span>
+<span class="font-semibold text-sm text-balance leading-tight">DNA-based plans</span>
+</div>
+<div class="p-5 border-b border-slate-100 dark:border-slate-800 flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-300">remove</span>
+</div>
+<div class="p-5 border-b border-slate-100 dark:border-slate-800 flex items-center justify-center bg-primary/5">
+<span class="material-symbols-outlined text-primary font-black">check_circle</span>
+</div>
+<!-- Row 3: 24/7 Nutritionist -->
+<div class="p-5 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl">nutrition</span>
+<span class="font-semibold text-sm leading-tight">24/7 Nutritionist</span>
+</div>
+<div class="p-5 flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-300">remove</span>
+</div>
+<div class="p-5 flex items-center justify-center bg-primary/5">
+<span class="material-symbols-outlined text-primary font-black">check_circle</span>
+</div>
+</div>
+</section>
+<!-- Testimonials Slider (Mockup Style) -->
+<section class="px-4 py-12 bg-slate-100 dark:bg-slate-900/30">
+<div class="max-w-4xl mx-auto overflow-hidden">
+<div class="flex gap-6 overflow-x-auto pb-8 snap-x no-scrollbar">
+<!-- Testimonial 1 -->
+<div class="min-w-[300px] @[480px]:min-w-[400px] snap-center bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 flex flex-col gap-4">
+<div class="flex gap-1 text-primary">
+<span class="material-symbols-outlined text-sm fill-1">star</span>
+<span class="material-symbols-outlined text-sm fill-1">star</span>
+<span class="material-symbols-outlined text-sm fill-1">star</span>
+<span class="material-symbols-outlined text-sm fill-1">star</span>
+<span class="material-symbols-outlined text-sm fill-1">star</span>
+</div>
+<p class="text-slate-600 dark:text-slate-300 italic leading-relaxed">"The DNA-based nutrition plan changed my life. I have more energy than I did in my 20s. Worth every penny."</p>
+<div class="flex items-center gap-3 mt-2">
+<div class="size-10 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold">JD</div>
+<div>
+<h4 class="font-bold text-sm">James D.</h4>
+<p class="text-xs text-slate-500">Pro Member for 14 months</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="min-w-[300px] @[480px]:min-w-[400px] snap-center bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 flex flex-col gap-4">
+<div class="flex gap-1 text-primary">
+<span class="material-symbols-outlined text-sm fill-1">star</span>
+<span class="material-symbols-outlined text-sm fill-1">star</span>
+<span class="material-symbols-outlined text-sm fill-1">star</span>
+<span class="material-symbols-outlined text-sm fill-1">star</span>
+<span class="material-symbols-outlined text-sm fill-1">star</span>
+</div>
+<p class="text-slate-600 dark:text-slate-300 italic leading-relaxed">"24/7 access to a nutritionist is like having a cheat code. My recovery times have plummeted."</p>
+<div class="flex items-center gap-3 mt-2">
+<div class="size-10 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold">SR</div>
+<div>
+<h4 class="font-bold text-sm">Sarah R.</h4>
+<p class="text-xs text-slate-500">Ultra Runner</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final Call to Action -->
+<section class="p-8 flex flex-col items-center gap-6 text-center">
+<h3 class="text-2xl font-black italic">ARE YOU READY?</h3>
+<div class="flex flex-col w-full max-w-md gap-4">
+<button class="group flex w-full cursor-pointer items-center justify-center rounded-xl h-16 bg-primary text-background-dark text-xl font-black transition-all hover:bg-primary/90 shadow-lg shadow-primary/20">
+                    START MY FREE TRIAL
+                    <span class="material-symbols-outlined ml-2 transition-transform group-hover:translate-x-1">arrow_forward</span>
+</button>
+<div class="flex flex-col gap-1">
+<p class="text-slate-500 text-xs font-medium uppercase tracking-widest">Secured by industry standard encryption</p>
+<div class="flex items-center justify-center gap-4 mt-2 opacity-50 grayscale">
+<span class="material-symbols-outlined">payments</span>
+<span class="material-symbols-outlined">account_balance</span>
+<span class="material-symbols-outlined">credit_card</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer Footer -->
+<footer class="mt-auto px-4 py-8 border-t border-slate-200 dark:border-slate-800 text-center">
+<p class="text-slate-400 text-[10px] leading-relaxed uppercase tracking-tighter max-w-md mx-auto">
+                Subscription will automatically renew at the end of the trial period. You can manage and cancel your subscription in your account settings. Terms of Service and Privacy Policy apply.
+            </p>
+</footer>
+</div>
+</body></html>

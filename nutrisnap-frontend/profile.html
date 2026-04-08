@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0df26c",
+                        "background-light": "#f5f8f7",
+                        "background-dark": "#102217",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Premium User Profile - Alex Rivers</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden">
+<!-- Header -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-primary/10">
+<div class="text-slate-900 dark:text-slate-100 flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">My Profile</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex cursor-pointer items-center justify-center rounded-xl h-12 bg-transparent text-slate-900 dark:text-slate-100 p-0">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</div>
+<!-- User Info -->
+<div class="flex p-4 @container">
+<div class="flex w-full flex-col gap-6 items-center">
+<div class="flex gap-4 flex-col items-center">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-32 w-32 border-4 border-primary shadow-lg shadow-primary/20" data-alt="Portrait of Alex Rivers, a smiling man" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDzkid2mN7uFtB4KQjFsGwEM93xcvKljd7vR0-aYegR-oOV2ni7fTZSvO9sbPgltafImTaS1DuM-SFxW2_Uo00sIzpUXMinDZwgdl6hIi8AdGTMvZkZcW5HuKhUbqHN6Zbdy4ECSOZXOVUWDiWQC1LrG1gyhXKlMh_M7CtpYPHwLF3uPj5OMABDPko1g50O5vQuMlxyR9-6X0k_dLxpZsZymy8htpIHE3Ze5rrDjnaaRmd1dz62AzE_uQPERp7VAaGprDl-45zMnhU");'>
+</div>
+<div class="absolute bottom-1 right-1 bg-primary text-slate-900 rounded-full p-1 border-2 border-background-light dark:border-background-dark">
+<span class="material-symbols-outlined text-sm font-bold">verified</span>
+</div>
+</div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-slate-900 dark:text-slate-100 text-[24px] font-bold leading-tight tracking-[-0.015em] text-center">Alex Rivers</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-primary text-sm">workspace_premium</span>
+<p class="text-primary text-sm font-semibold uppercase tracking-wider">Premium Member</p>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm mt-1">Helping others find balance since 2023</p>
+</div>
+</div>
+<div class="flex gap-3 w-full max-w-[480px]">
+<button class="flex-1 flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-11 px-4 bg-primary text-slate-900 text-sm font-bold leading-normal tracking-[0.015em] shadow-md shadow-primary/20">
+<span class="truncate">Edit Profile</span>
+</button>
+<button class="flex-1 flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-11 px-4 bg-primary/10 text-primary border border-primary/30 text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Share Progress</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Health Snapshot -->
+<div class="px-4 py-2">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] mb-4">Health Snapshot</h3>
+<div class="grid grid-cols-3 gap-3">
+<div class="flex flex-col gap-2 rounded-xl p-4 bg-primary/5 border border-primary/10 shadow-sm">
+<p class="text-slate-600 dark:text-slate-400 text-xs font-medium leading-normal">Weight</p>
+<p class="text-slate-900 dark:text-slate-100 tracking-light text-xl font-bold leading-tight">72.4kg</p>
+<p class="text-red-500 text-[10px] font-bold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px]">trending_up</span> 0.2
+                    </p>
+</div>
+<div class="flex flex-col gap-2 rounded-xl p-4 bg-primary/5 border border-primary/10 shadow-sm">
+<p class="text-slate-600 dark:text-slate-400 text-xs font-medium leading-normal">Goal</p>
+<p class="text-slate-900 dark:text-slate-100 tracking-light text-xl font-bold leading-tight">68.0kg</p>
+<p class="text-primary text-[10px] font-bold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px]">flag</span> 4.4 left
+                    </p>
+</div>
+<div class="flex flex-col gap-2 rounded-xl p-4 bg-primary text-slate-900 shadow-md shadow-primary/10">
+<p class="text-slate-900/70 text-xs font-medium leading-normal">Streak</p>
+<p class="text-slate-900 tracking-light text-xl font-bold leading-tight">14 Days</p>
+<p class="text-slate-900/70 text-[10px] font-bold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px]">local_fire_department</span> Keep it up!
+                    </p>
+</div>
+</div>
+</div>
+<!-- Badges -->
+<div class="px-4 py-6">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em]">Recent Badges</h3>
+<p class="text-primary text-sm font-semibold">View all</p>
+</div>
+<div class="flex gap-4 overflow-x-auto pb-2 scrollbar-hide">
+<div class="flex flex-col items-center gap-2 shrink-0">
+<div class="w-14 h-14 rounded-full bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center border-2 border-orange-400 shadow-inner shadow-orange-500/20">
+<span class="material-symbols-outlined text-orange-500 text-2xl">local_fire_department</span>
+</div>
+<span class="text-[10px] font-bold text-slate-500 dark:text-slate-400">Consistency</span>
+</div>
+<div class="flex flex-col items-center gap-2 shrink-0">
+<div class="w-14 h-14 rounded-full bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center border-2 border-blue-400 shadow-inner shadow-blue-500/20">
+<span class="material-symbols-outlined text-blue-500 text-2xl">water_drop</span>
+</div>
+<span class="text-[10px] font-bold text-slate-500 dark:text-slate-400">Hydrated</span>
+</div>
+<div class="flex flex-col items-center gap-2 shrink-0">
+<div class="w-14 h-14 rounded-full bg-primary/20 flex items-center justify-center border-2 border-primary shadow-inner shadow-primary/20">
+<span class="material-symbols-outlined text-primary text-2xl">eco</span>
+</div>
+<span class="text-[10px] font-bold text-slate-500 dark:text-slate-400">Green Eater</span>
+</div>
+<div class="flex flex-col items-center gap-2 shrink-0">
+<div class="w-14 h-14 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center border-2 border-slate-300 dark:border-slate-700 opacity-50">
+<span class="material-symbols-outlined text-slate-400 text-2xl">lock</span>
+</div>
+<span class="text-[10px] font-bold text-slate-500 dark:text-slate-400">Pro Chef</span>
+</div>
+</div>
+</div>
+<!-- My Shared Meals -->
+<div class="px-4 py-2 mb-20">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] mb-4">My Shared Meals</h3>
+<div class="flex border-b border-primary/10 mb-6">
+<button class="flex-1 py-2 text-sm font-bold text-primary border-b-2 border-primary">
+    My Posts
+  </button>
+<button class="flex-1 py-2 text-sm font-medium text-slate-500 dark:text-slate-400 hover:text-primary transition-colors">
+    Saved Recipes
+  </button>
+</div><div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-2 rounded-xl overflow-hidden bg-background-light dark:bg-background-dark border border-primary/10 shadow-sm">
+<div class="aspect-square bg-cover bg-center" data-alt="A healthy green salad with grilled chicken" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBeWzbt43RlVPToA236hlKNjIf5SnnC_v_TlJLuAGtdSpuADaSfjWRNusYs7ad6lj4Vh_YikMW_R3cjk6OTaobnGmg4KYadge6_iR1KUcjGx8QyMR9ys_wx62kL8_tyigsl0X66CnTH2o8ijQJ5TcrcYDkmZnd9ejmixLWMTi9BYs5o-3ITofPSixdt85wzLURcWFV7JIrKetkMGAPI5HKmqy5sNy3kX9bq3iz8otxZ6sBq5Ae9ar1EzInRyZxEPaVDnhPQQDTW2-s");'></div>
+<div class="p-3">
+<p class="text-sm font-bold truncate text-slate-900 dark:text-slate-100">Grilled Pesto Salad</p>
+<div class="flex items-center justify-between mt-1 text-slate-500 text-[10px]">
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[12px]">favorite</span> 124</span>
+<span>2 days ago</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-xl overflow-hidden bg-background-light dark:bg-background-dark border border-primary/10 shadow-sm">
+<div class="aspect-square bg-cover bg-center" data-alt="Avocado toast with poached egg" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDwjn_1aqYrv3UWPUbY9p3nrK442fm9UppxIRP4myVx-1AvF00L6d0Hwi_DyPxE0AGfFb0AbAAjyYTbr-q9wmbAbCOqFR2tNDuSouyeRLKey4JywhLlulKEZh-_GO4kmbuKjHtn1CA7D4W7q273ZNOkPSg7rwTKjmotn_V0gLd4hZepZKNAXcY7vAUQazneAM7Hdx0ARlgLdGtGG5z0uwlBunM5vF2pLZ7g3WOuWq7XGBOKOS5okQqI9WB4oT9a6vAeFu7b9zvLL2A");'></div>
+<div class="p-3">
+<p class="text-sm font-bold truncate text-slate-900 dark:text-slate-100">Morning Energy Toast</p>
+<div class="flex items-center justify-between mt-1 text-slate-500 text-[10px]">
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[12px]">favorite</span> 89</span>
+<span>4 days ago</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-xl overflow-hidden bg-background-light dark:bg-background-dark border border-primary/10 shadow-sm">
+<div class="aspect-square bg-cover bg-center" data-alt="Colorful mediterranean bowl with hummus" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC_XG-2lUDqciP1_aAaUEwJPAHko4GY7biNUhWIUXCslpDYuawPHnZzQoEDSBmvQrF0Hd-lcMPdNZLNcFWMectfrRr6DoKJabpRUtvy3zxGaIp225I20qI48GnBNEUc8TwtkKCerwEflr9A41xNM00KY7MGrr-Mv8OOmBbRHkIKCOVAGSs3soXYKjc4CYdceJLUtm19T9-ieotF7KPxivhCI1tXA2cSOPmAUkLUAzdyusEa8RhbY1rpfXYCQTs8NaGziuHDfUleBK8");'></div>
+<div class="p-3">
+<p class="text-sm font-bold truncate text-slate-900 dark:text-slate-100">Rainbow Veggie Bowl</p>
+<div class="flex items-center justify-between mt-1 text-slate-500 text-[10px]">
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[12px]">favorite</span> 256</span>
+<span>1 week ago</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed border-primary/20 p-4 bg-primary/5 cursor-pointer">
+<span class="material-symbols-outlined text-primary text-3xl">add_circle</span>
+<p class="text-xs font-bold text-primary">Post New Meal</p>
+</div>
+</div><div class="mt-8">
+<h4 class="text-slate-900 dark:text-slate-100 text-md font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">bookmark</span> Saved Recipes
+  </h4>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-2 rounded-xl overflow-hidden bg-background-light dark:bg-background-dark border border-primary/10 shadow-sm">
+<div class="aspect-square bg-cover bg-center" style="background-image: url('https://placeholder.pics/svg/300');"></div>
+<div class="p-3">
+<p class="text-sm font-bold truncate text-slate-900 dark:text-slate-100">Quinoa Buddha Bowl</p>
+<div class="flex items-center justify-between mt-1 text-slate-500 text-[10px]">
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[12px]">timer</span> 15 min</span>
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[12px] text-primary">bolt</span> 420 kcal</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-xl overflow-hidden bg-background-light dark:bg-background-dark border border-primary/10 shadow-sm">
+<div class="aspect-square bg-cover bg-center" style="background-image: url('https://placeholder.pics/svg/300');"></div>
+<div class="p-3">
+<p class="text-sm font-bold truncate text-slate-900 dark:text-slate-100">Mediterranean Salad</p>
+<div class="flex items-center justify-between mt-1 text-slate-500 text-[10px]">
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[12px]">timer</span> 10 min</span>
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[12px] text-primary">bolt</span> 350 kcal</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-xl overflow-hidden bg-background-light dark:bg-background-dark border border-primary/10 shadow-sm">
+<div class="aspect-square bg-cover bg-center" style="background-image: url('https://placeholder.pics/svg/300');"></div>
+<div class="p-3">
+<p class="text-sm font-bold truncate text-slate-900 dark:text-slate-100">Zucchini Pasta</p>
+<div class="flex items-center justify-between mt-1 text-slate-500 text-[10px]">
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[12px]">timer</span> 20 min</span>
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[12px] text-primary">bolt</span> 280 kcal</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed border-primary/20 p-4 bg-primary/5 cursor-pointer">
+<span class="material-symbols-outlined text-primary text-3xl">search</span>
+<p class="text-xs font-bold text-primary">Browse More</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation -->
+<div class="fixed bottom-0 w-full bg-background-light dark:bg-background-dark border-t border-primary/10 z-20">
+<div class="flex gap-2 px-4 pb-3 pt-2">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">home</span>
+</div>
+<p class="text-[10px] font-medium leading-normal tracking-[0.015em]">Feed</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">calendar_today</span>
+</div>
+<p class="text-[10px] font-medium leading-normal tracking-[0.015em]">Plan</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined text-3xl">add_circle</span>
+</div>
+<p class="text-[10px] font-medium leading-normal tracking-[0.015em]">Log</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+</div>
+<p class="text-[10px] font-bold leading-normal tracking-[0.015em]">Profile</p>
+</a>
+</div>
+</div>
+</div>
+</body></html>

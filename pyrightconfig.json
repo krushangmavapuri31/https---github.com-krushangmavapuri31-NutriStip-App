@@ -1,0 +1,7 @@
+{
+  "venvPath": "nutrisnap-backend",
+  "venv": "venv",
+  "extraPaths": [
+    "nutrisnap-backend"
+  ]
+}

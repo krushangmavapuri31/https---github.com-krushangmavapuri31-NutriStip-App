@@ -1,0 +1,50 @@
+# =============================================================================
+#  NutriSnap Backend — Docker Ignore
+#  Keeps the build context small → faster builds
+# =============================================================================
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# Docker
+Dockerfile
+docker-compose.yml
+docker-compose.*.yml
+.dockerignore
+
+# Environment (secrets must be injected at runtime)
+.env
+.env.*
+
+# Testing & Analysis
+pyright_errors*
+pyrightconfig.json
+htmlcov/
+.coverage
+.pytest_cache/
+tests/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docs
+*.md
+LICENSE
